@@ -10,160 +10,51 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://finrisklab.dev/" />
   <style>
-    :root{
-      --bg:#0f172a;      /* slate-900 */
-      --card:#111827;    /* gray-900 */
-      --muted:#94a3b8;   /* slate-400 */
-      --text:#e5e7eb;    /* gray-200 */
-      --accent:#38bdf8;  /* sky-400 */
-      --link:#7dd3fc;    /* sky-300 */
-      --chip:#1f2937;    /* gray-800 */
-      --border:#1f2937;
-    }
+    :root{--bg:#0f172a;--card:#111827;--muted:#94a3b8;--text:#e5e7eb;--accent:#38bdf8;--link:#7dd3fc;--chip:#1f2937;--border:#1f2937}
     *{box-sizing:border-box}
-    body{
-      margin:0; font-family: system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
-      background:linear-gradient(180deg,#0b1223 0%, #0f172a 100%);
-      color:var(--text);
-    }
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:linear-gradient(180deg,#0b1223 0%, #0f172a 100%);color:var(--text)}
     .wrap{max-width:980px;margin:0 auto;padding:28px 20px 56px}
     header{padding:18px 0 10px;border-bottom:1px solid var(--border);margin-bottom:28px}
-    h1{margin:0;font-size:28px;letter-spacing:.5px}
-    .tagline{color:var(--muted);margin-top:6px}
-    .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    h1{margin:0;font-size:28px;letter-spacing:.5px}.tagline{color:var(--muted);margin-top:6px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
     .chip{background:var(--chip);border:1px solid var(--border);border-radius:999px;padding:6px 10px;color:#cbd5e1;font-size:13px}
-    .hero{display:grid;gap:18px;grid-template-columns:1fr}
-    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
-    h2{margin:0 0 8px;font-size:18px}
-    p{margin:8px 0 0;color:#dbeafe;line-height:1.7}
-    a{color:var(--link);text-decoration:none}
-    a:hover{color:#a5f3fc;text-decoration:underline}
-    .grid{display:grid;gap:16px;grid-template-columns:1fr}
-    .list{margin:8px 0 0;padding-left:18px}
-    .list li{margin:6px 0}
-    footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
-    .btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
-    .btn{
-      display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--accent);
-      color:#e0f2fe;background:rgba(56,189,248,.08)
-    }
-    .btn:hover{background:rgba(56,189,248,.18)}
-    @media(min-width:900px){
-      .hero{grid-template-columns:1.2fr .8fr}
-      .grid{grid-template-columns:1fr 1fr}
-    }
+    .hero{display:grid;gap:18px;grid-template-columns:1fr}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px}
+    h2{margin:0 0 8px;font-size:18px}p{margin:8px 0 0;color:#dbeafe;line-height:1.7}a{color:var(--link);text-decoration:none}a:hover{color:#a5f3fc;text-decoration:underline}
+    .grid{display:grid;gap:16px;grid-template-columns:1fr}.list{margin:8px 0 0;padding-left:18px}.list li{margin:6px 0}
+    footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;border:1px solid var(--accent);color:#e0f2fe;background:rgba(56,189,248,.08)}.btn:hover{background:rgba(56,189,248,.18)}
+    @media(min-width:900px){.hero{grid-template-columns:1.2fr .8fr}.grid{grid-template-columns:1fr 1fr}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header>
-      <h1>FinRiskLab</h1>
-      <div class="tagline">Independent research in financial risk analytics, auditing &amp; RegTech</div>
-      <div class="chips">
-        <span class="chip">Explainable AI</span>
-        <span class="chip">Financial Risk Analytics</span>
-        <span class="chip">Graph-Based Auditing</span>
-        <span class="chip">RegTech</span>
-      </div>
-    </header>
-
+    <header><h1>FinRiskLab</h1><div class="tagline">Independent research in financial risk analytics, auditing &amp; RegTech</div><div class="chips"><span class="chip">Explainable AI</span><span class="chip">Financial Risk Analytics</span><span class="chip">Graph-Based Auditing</span><span class="chip">RegTech</span></div></header>
     <section class="hero">
-      <div class="card">
-        <h2>About</h2>
-        <p>
-          I am Lixin Zhang, FRM, a banking risk management professional and independent researcher with over a decade of industry experience.
-          My research explores explainable AI, financial risk analytics, graph-based financial auditing, and regulatory technology.
-          I focus on connecting predictive models, financial transaction relationships, and regulatory evidence to support transparent, verifiable risk assessment and audit decision-making.
-        </p>
-        <div class="btnrow">
-          <a class="btn" href="https://scholar.google.com/citations?user=cyrLXoMAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <a class="btn" href="mailto:zhanglixin@finrisklab.dev">Contact</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <h2>Quick Links</h2>
-        <ul class="list">
-          <li><a href="https://github.com/ZhangLixin0714/fin-risk-models" target="_blank" rel="noopener">Fin-Risk Models – GitHub Repo</a></li>
-          <li><a href="https://raw.githubusercontent.com/ZhangLixin0714/risk-monitoring-rules/main/risk_rules_demo_package.zip">Download: risk_rules_demo_package.zip</a></li>
-          <li><a href="https://zhanglixin0714.github.io/risk-monitoring-rules/" target="_blank" rel="noopener">Form &amp; Acknowledgement Pages</a></li>
-        </ul>
-      </div>
+      <div class="card"><h2>About</h2><p>I am Lixin Zhang, FRM, a banking risk management professional and independent researcher with over a decade of industry experience. My research explores explainable AI, financial risk analytics, graph-based financial auditing, and regulatory technology. I focus on connecting predictive models, financial transaction relationships, and regulatory evidence to support transparent, verifiable risk assessment and audit decision-making.</p><div class="btnrow"><a class="btn" href="https://scholar.google.com/citations?user=cyrLXoMAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a class="btn" href="mailto:zhanglixin@finrisklab.dev">Contact</a></div></div>
+      <div class="card"><h2>Quick Links</h2><ul class="list"><li><a href="https://github.com/ZhangLixin0714/fin-risk-models" target="_blank" rel="noopener">Fin-Risk Models – GitHub Repo</a></li><li><a href="https://raw.githubusercontent.com/ZhangLixin0714/risk-monitoring-rules/main/risk_rules_demo_package.zip">Download: risk_rules_demo_package.zip</a></li><li><a href="https://zhanglixin0714.github.io/risk-monitoring-rules/" target="_blank" rel="noopener">Form &amp; Acknowledgement Pages</a></li></ul></div>
     </section>
-
     <section class="grid" style="margin-top:16px">
-      <div class="card">
-        <h2>Research &amp; Publications</h2>
-        <p>Published research on explainable credit risk modeling and financial fraud detection.</p>
-        <ul class="list">
-          <li><a href="/publications/explainable-loan-risk-2025.html">Using Explainable Machine Learning to Predict Loan Risk in Consumer Finance</a> (2025)</li>
-          <li><a href="/publications/credit-card-fraud-2025.html">Credit Card Fraud Detection Based on Machine Learning Algorithms</a> (2025)</li>
-        </ul>
-        <div class="btnrow"><a class="btn" href="/publications/">All publications</a></div>
-        <p>Explore current research directions below. Published papers are listed separately from ongoing research interests.</p>
-      </div>
-
-      <div class="card">
-        <h2>Tools</h2>
-        <p>
-          Open-source rules and demo package for risk monitoring and analysis:
-        </p>
-        <ul class="list">
-          <li><a href="https://raw.githubusercontent.com/ZhangLixin0714/risk-monitoring-rules/main/risk_rules_demo_package.zip">risk_rules_demo_package.zip</a></li>
-          <li><a href="https://github.com/ZhangLixin0714/fin-risk-models" target="_blank" rel="noopener">Repository &amp; scripts</a></li>
-        </ul>
-      </div>
+      <div class="card"><h2>Research &amp; Publications</h2><p>Published research on explainable credit risk modeling and financial fraud detection.</p><ul class="list"><li><a href="/publications/explainable-loan-risk-2025.html">Using Explainable Machine Learning to Predict Loan Risk in Consumer Finance</a> (2025)</li><li><a href="/publications/credit-card-fraud-2025.html">Credit Card Fraud Detection Based on Machine Learning Algorithms</a> (2025)</li></ul><div class="btnrow"><a class="btn" href="/publications/">All publications</a></div><p>Explore current research directions below. Published papers are listed separately from ongoing research interests.</p></div>
+      <div class="card"><h2>Tools</h2><p>Open-source rules and demo package for risk monitoring and analysis:</p><ul class="list"><li><a href="https://raw.githubusercontent.com/ZhangLixin0714/risk-monitoring-rules/main/risk_rules_demo_package.zip">risk_rules_demo_package.zip</a></li><li><a href="https://github.com/ZhangLixin0714/fin-risk-models" target="_blank" rel="noopener">Repository &amp; scripts</a></li></ul></div>
     </section>
-
     <section class="card" style="margin-top:16px" aria-labelledby="regulatory-research">
       <h2 id="regulatory-research">Regulatory Research &amp; Public Comments</h2>
       <h3 style="font-size:16px;margin:12px 0 6px">Risk-Based Customer Due Diligence: Maintaining Control Effectiveness While Reducing Redundant Verification</h3>
       <p class="tagline">Independent technical public comment and technical appendix · Submitted December 2, 2026</p>
       <p>Submitted to the U.S. Financial Crimes Enforcement Network (FinCEN) in response to its proposed Customer Due Diligence Requirements for Covered Financial Institutions (Docket FINCEN-2026-0298; RIN 1506-AB78). The research addresses Questions 4, 9, and 10 and Section IX, with a focus on risk-based reassessment, control effectiveness, technology-neutral implementation, and regulatory burden.</p>
       <p>The analysis uses public regulatory evidence, selected public data, 25 fictional control-test scenarios, and hypothetical cost sensitivity analysis. The synthetic tests check expected scripted behavior, not actual bank performance.</p>
-      <p><strong>Status:</strong> Submission confirmed on December 2, 2026; official public posting has not been verified as of December 4, 2026. Submission does not imply agency endorsement or adoption.</p>
+      <p><strong>Status:</strong> Publicly posted on December 2, 2026. Official Comment ID: <a href="https://www.regulations.gov/comment/FINCEN-2026-0298-0023" target="_blank" rel="noopener">FINCEN-2026-0298-0023</a>. The official record displays two attachments. Public posting does not imply agency endorsement or policy adoption.</p>
       <div class="btnrow">
         <a class="btn" href="https://raw.githubusercontent.com/ZhangLixin0714/fin-risk-models/main/research/fincen-cdd-2026/documents/FinRiskLab_FinCEN_Public_Comment_Submission.pdf" target="_blank" rel="noopener">Public Comment PDF</a>
         <a class="btn" href="https://raw.githubusercontent.com/ZhangLixin0714/fin-risk-models/main/research/fincen-cdd-2026/documents/FinRiskLab_FinCEN_Technical_Appendix_Submission.pdf" target="_blank" rel="noopener">Technical Appendix PDF</a>
         <a class="btn" href="https://github.com/ZhangLixin0714/fin-risk-models/tree/main/research/fincen-cdd-2026" target="_blank" rel="noopener">Research Repository</a>
         <a class="btn" href="https://github.com/ZhangLixin0714/fin-risk-models/releases/download/fincen-cdd-2026-v1.0.0/FinRiskLab_FinCEN_Public_Research_v1.0.0.zip" target="_blank" rel="noopener">Download Reproducibility Package</a>
         <a class="btn" href="https://github.com/ZhangLixin0714/fin-risk-models/releases/tag/fincen-cdd-2026-v1.0.0" target="_blank" rel="noopener">GitHub Release</a>
-        <a class="btn" href="https://www.regulations.gov/docket/FINCEN-2026-0298" target="_blank" rel="noopener">Official rulemaking docket</a>
+        <a class="btn" href="https://www.regulations.gov/comment/FINCEN-2026-0298-0023" target="_blank" rel="noopener">Official public comment record</a>
       </div>
       <p class="tagline">Research conducted in a personal capacity, not on behalf of an employer or financial institution.</p>
     </section>
-
-    <section class="card" style="margin-top:16px" aria-labelledby="research-directions">
-      <h2 id="research-directions">Current Research Directions</h2>
-      <div class="grid">
-        <div class="card">
-          <h2>Predictive Risk Analytics</h2>
-          <p>Explainable machine learning for consumer credit risk and transaction fraud detection, with attention to model validation and interpretable decision support.</p>
-        </div>
-        <div class="card">
-          <h2>Graph-Based Financial Auditing</h2>
-          <p>Exploring knowledge graphs and temporal financial transaction networks for fund-flow tracing, internal-account governance, and explainable audit evidence.</p>
-        </div>
-        <div class="card">
-          <h2>Regulatory Intelligence</h2>
-          <p>Natural language processing and structured analysis of public regulatory enforcement information to support compliance risk identification.</p>
-        </div>
-        <div class="card">
-          <h2>Financial Statement Fraud Detection</h2>
-          <p>Exploring interpretable early-warning models using public financial statement and enforcement information, with attention to temporal validation and rare-event detection.</p>
-        </div>
-      </div>
-      <p class="tagline">Research interests include ongoing and planned work. Public research materials exclude confidential banking and customer information.</p>
-    </section>
-
-    <section class="card" style="margin-top:16px">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:zhanglixin@finrisklab.dev">zhanglixin@finrisklab.dev</a></p>
-    </section>
-
-    <footer>
-      Contact for academic feedback only. No commercial services while employed.
-    </footer>
+    <section class="card" style="margin-top:16px" aria-labelledby="research-directions"><h2 id="research-directions">Current Research Directions</h2><div class="grid"><div class="card"><h2>Predictive Risk Analytics</h2><p>Explainable machine learning for consumer credit risk and transaction fraud detection, with attention to model validation and interpretable decision support.</p></div><div class="card"><h2>Graph-Based Financial Auditing</h2><p>Exploring knowledge graphs and temporal financial transaction networks for fund-flow tracing, internal-account governance, and explainable audit evidence.</p></div><div class="card"><h2>Regulatory Intelligence</h2><p>Natural language processing and structured analysis of public regulatory enforcement information to support compliance risk identification.</p></div><div class="card"><h2>Financial Statement Fraud Detection</h2><p>Exploring interpretable early-warning models using public financial statement and enforcement information, with attention to temporal validation and rare-event detection.</p></div></div><p class="tagline">Research interests include ongoing and planned work. Public research materials exclude confidential banking and customer information.</p></section>
+    <section class="card" style="margin-top:16px"><h2>Contact</h2><p>Email: <a href="mailto:zhanglixin@finrisklab.dev">zhanglixin@finrisklab.dev</a></p></section>
+    <footer>Contact for academic feedback only. No commercial services while employed.</footer>
   </div>
-</body>
-</html>
+</body></html>
